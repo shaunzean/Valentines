@@ -1,0 +1,114 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:#ffdde1;
+  overflow-x:hidden;
+  text-align:center;
+}
+
+/* Pages */
+.page{
+  display:none;
+  min-height:100vh;
+  padding:40px;
+}
+.active{
+  display:block;
+}
+
+h1{
+  color:#ff4d6d;
+  margin-bottom:20px;
+}
+
+/* Input & Buttons */
+input{
+  padding:15px;
+  width:260px;
+  border-radius:20px;
+  border:none;
+  font-size:16px;
+  text-align:center;
+}
+
+button{
+  padding:12px 25px;
+  border:none;
+  border-radius:20px;
+  background:#ff4d6d;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  margin:10px;
+  transition:0.3s;
+}
+button:hover{
+  transform:scale(1.1);
+}
+
+img{
+  max-width:250px;
+  margin:20px auto;
+}
+
+/* Falling Hearts */
+.heart{
+  position:fixed;
+  top:-10px;
+  color:#ff4d6d;
+  animation:fall linear infinite;
+}
+@keyframes fall{
+  to{ transform:translateY(110vh); }
+}
+
+/* Scroll Area */
+.scroll-area{
+  max-width:700px;
+  margin:auto;
+}
+
+/* MESSAGE BOX */
+.message-box{
+  max-width:650px;
+  margin:50px auto;
+  background:#fff;
+  border-radius:25px;
+  padding:30px 25px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+.message-box h2{
+  color:#ff4d6d;
+  margin-bottom:15px;
+}
+
+.message-content{
+  max-height:260px;        /* scroll height */
+  overflow-y:auto;
+  padding-right:10px;
+}
+
+.message-content p{
+  font-size:15px;
+  line-height:1.8;
+  color:#333;
+  text-align:left;
+}
+
+
+/* Music & Gallery */
+.music{
+  margin:40px 0;
+}
+
+.gallery img{
+  width:150px;
+  border-radius:20px;
+  margin:10px;
+}

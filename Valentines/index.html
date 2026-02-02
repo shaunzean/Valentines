@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="My Valentine’s Day website with hearts and love messages.">
+<title>Happy Valentine’s Day 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <h1>Happy Valentine’s Day baby! 💕</h1>
+  <p id="countdown"></p>
+  <input id="nameInput" placeholder="Enter your name">
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+  <h1>Will you be my Valentine? 💘</h1>
+  <button onclick="yesPage()">Yes</button>
+  <button onclick="noPage()">No</button>
+</div>
+
+<!-- YES PAGE -->
+<div class="page" id="yesPage">
+  <img src="images/happy cat.jpg" alt="Happy Cat">
+  <br>
+  <button onclick="goPage(2)">Back</button>
+  <button onclick="goPage(4)">Next</button>
+</div>
+
+<!-- NO PAGE -->
+<div class="page" id="noPage">
+  <img src="images/sad cat.jpg" alt="Sad Cat">
+  <br>
+  <button onclick="goPage(2)">Back</button>
+</div>
+
+<!-- MESSAGE BOX -->
+<div class="message-box">
+  <h2>For you, my love 💖</h2>
+
+  <div class="message-content">
+    <p>
+      Sahriekah, my love, this message comes straight from the deepest part of my heart.
+      From the moment you entered my life, everything changed in the most beautiful way.
+      You became my comfort, my happiness, and my safe place.
+
+      Loving you feels natural and effortless. Even on the days when life feels heavy,
+      just the thought of you makes everything lighter. You inspire me to be better,
+      to love deeper, and to dream bigger.
+
+      I love the way you understand me even when I don’t say much.
+      You make ordinary moments feel special and silence feel comforting.
+      With you, love feels safe, warm, and real.
+
+      Choosing you is the easiest decision I have ever made.
+      You are not just my Valentine — you are my heart.
+
+      Thank you for being you. Thank you for loving me.
+      I promise to keep choosing you every single day.
+      Happy Valentine’s Day, my love. 💖
+    </p>
+  </div>
+</div>
+
+
+    <!-- MUSIC -->
+    <div class="music">
+      <audio id="bgMusic" controls loop>
+        <source src="music/KIDO3008 - U(You) (Lyric Video).mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
+    <!-- GALLERY -->
+    <div class="gallery">
+      <img src="images/p1.jpg">
+      <img src="images/p2.jpg">
+      <img src="images/p3.jpg">
+    </div>
+
+  </div>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
